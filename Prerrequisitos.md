@@ -10,3 +10,5 @@
 [Ver video](http://youtu.be/AA90hYiE27k)
 # Crear cuenta de AWS
 [Ver video](http://youtu.be/iUyZxiTv8hM)
+# Instalación Python
+[Ver video](http://youtu.be/mFd96885Ibw)
