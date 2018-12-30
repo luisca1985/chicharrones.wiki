@@ -8,3 +8,5 @@
 [Ver video](http://youtu.be/fU5N3HdvDBg)
 # Instalación MongoDB
 [Ver video](http://youtu.be/AA90hYiE27k)
+# Crear cuenta de AWS
+[Ver video](http://youtu.be/iUyZxiTv8hM)
