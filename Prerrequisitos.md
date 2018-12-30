@@ -6,3 +6,5 @@
 [Ver video](http://youtu.be/-n7fzNDvPPE)
 # Instalación Node.js
 [Ver video](http://youtu.be/fU5N3HdvDBg)
+# Instalación MongoDB
+[Ver video](http://youtu.be/AA90hYiE27k)
