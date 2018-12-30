@@ -4,3 +4,4 @@
   * [Clonar proyecto desde Github](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#clonar-proyecto-desde-gitub)
   * [Instalación Node.js](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#instalaci%C3%B3n-nodejs)
   * [Instalación MongoDB](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#instalaci%C3%B3n-mongodb)
+  * [Crear cuenta de AWS](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#crear-cuenta-de-aws)
