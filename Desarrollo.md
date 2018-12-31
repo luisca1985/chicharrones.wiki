@@ -10,3 +10,5 @@
 [Ver video](http://youtu.be/jlzCP1HeuUI)
 # Configuración de Mongoose
 [Ver video](http://youtu.be/vrQeSNszCLk)
+# Configuración de rutas
+[Ver video](http://youtu.be/Hlicc0RRGeU)
