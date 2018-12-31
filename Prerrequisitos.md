@@ -10,5 +10,7 @@
 [Ver video](http://youtu.be/AA90hYiE27k)
 # Instalación Python
 [Ver video](http://youtu.be/mFd96885Ibw)
+# Instalación Sublime
+[Ver video](http://youtu.be/JudjXZYESOM)
 # Crear cuenta de AWS
 [Ver video](http://youtu.be/iUyZxiTv8hM)
