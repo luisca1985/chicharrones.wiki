@@ -8,5 +8,5 @@
 [Ver video](https://youtu.be/hcGJQ17S_J0)
 # Configuración Middlewares (morgan y json)
 [Ver video](http://youtu.be/jlzCP1HeuUI)
-# Configuración Mongoose
+# Configuración de Mongoose
 [Ver video]()
