@@ -7,4 +7,4 @@
   * [Instalación Python](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#instalaci%C3%B3n-python)
   * [Crear cuenta de AWS](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#crear-cuenta-de-aws)
 * [Desarrollo](https://github.com/luisca1985/chicharrones/wiki/Desarrollo)
-  * [Estructura backend (server) y packages.json (init)]
+  * [Estructura backend (server) y packages.json (init)](https://github.com/luisca1985/chicharrones/wiki/Desarrollo#estructura-backend-server-y-packagejson)
