@@ -6,3 +6,5 @@
 [Ver video](http://youtu.be/vbbKuliQd4Q)
 # Instalación nodemon (reinicia el servidor al modificar archivos .js)
 [Ver video](https://youtu.be/hcGJQ17S_J0)
+# Configuración Middlewares
+[Ver video]()
