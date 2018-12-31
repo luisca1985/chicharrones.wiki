@@ -6,7 +6,7 @@
 [Ver video](http://youtu.be/vbbKuliQd4Q)
 # Instalación nodemon (reinicia el servidor al modificar archivos .js)
 [Ver video](https://youtu.be/hcGJQ17S_J0)
-# Configuración Middlewares (morgan y json)
+# Configuración de los Middlewares (morgan y json)
 [Ver video](http://youtu.be/jlzCP1HeuUI)
 # Configuración de Mongoose
 [Ver video]()
