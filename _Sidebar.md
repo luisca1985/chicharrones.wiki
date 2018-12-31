@@ -11,3 +11,4 @@
   * [Instalación de Express e incio del servidor](https://github.com/luisca1985/chicharrones/wiki/Desarrollo#instalaci%C3%B3n-de-express-e-inicio-del-servidor)
   * [Configuración del puerto](https://github.com/luisca1985/chicharrones/wiki/Desarrollo#configuraci%C3%B3n-del-puerto)
   * [Instalación nodemon (reinicia el servidor al modificar archivos .js)](https://github.com/luisca1985/chicharrones/wiki/Desarrollo#instalaci%C3%B3n-nodemon-reinicia-el-servidor-al-modificar-archivos-js)
+  * [Configuración de Middlewares (morgan y json)](https://github.com/luisca1985/chicharrones/wiki/Desarrollo#configuraci%C3%B3n-middlewares-morgan-y-json)
