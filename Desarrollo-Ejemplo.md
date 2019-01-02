@@ -12,5 +12,5 @@
 [Ver video](http://youtu.be/vrQeSNszCLk)
 # Configuración de rutas
 [Ver video](http://youtu.be/Hlicc0RRGeU)
-#Creación del modelo de la base de datos
+# Creación del modelo de la base de datos
 [Ver video](http://youtu.be/jOTtj2DvQPI)
