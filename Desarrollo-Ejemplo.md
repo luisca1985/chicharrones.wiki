@@ -17,6 +17,6 @@
 # Configuración de los controladores
 [Ver video](http://youtu.be/FomKJdlLjvY)
 # Comunicación con la base de datos
-[Ver video (parte 1)]()
+[Ver video (parte 1)](http://youtu.be/MR75UbSz2RA)
 
 [Ver video (parte 2)]()
