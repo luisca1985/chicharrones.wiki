@@ -16,3 +16,4 @@
   * [Configuración de rutas](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo#configuraci%C3%B3n-de-rutas)
   * [Creación del modelo de la base de datos](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo#creaci%C3%B3n-del-modelo-de-la-base-de-datos)
   * [Configuración de los controladores](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo#configuraci%C3%B3n-de-los-controladores)
+  * [Comunicación con la base de datos](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo#comunicaci%C3%B3n-con-la-base-de-datos)
