@@ -14,3 +14,4 @@
   * [Configuración de los Middlewares (morgan y json)](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo#configuraci%C3%B3n-middlewares-morgan-y-json)
   * [Configuración de Mongoose](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo#configuraci%C3%B3n-mongoose)
   * [Configuración de rutas](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo#configuraci%C3%B3n-de-rutas)
+  * [Creación del modelo de la base de datos](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo#creaci%C3%B3n-del-modelo-de-la-base-de-datos)
