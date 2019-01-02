@@ -14,3 +14,5 @@
 [Ver video](http://youtu.be/Hlicc0RRGeU)
 # Creación del modelo de la base de datos
 [Ver video](http://youtu.be/jOTtj2DvQPI)
+# Configuración de los controladores
+[Ver video](http://youtu.be/FomKJdlLjvY)
