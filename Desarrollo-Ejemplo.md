@@ -21,4 +21,4 @@
 
 [Ver video (parte 2)](http://youtu.be/1I82XuuRHHo)
 
-[Ver video (parte 3)]()
+[Ver video (parte 3)](http://youtu.be/uJG0KHQrOmM)
