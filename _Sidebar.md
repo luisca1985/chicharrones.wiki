@@ -5,6 +5,7 @@
   * [Instalación Node.js](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#instalaci%C3%B3n-nodejs)
   * [Instalación MongoDB](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#instalaci%C3%B3n-mongodb)
   * [Instalación Python](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#instalaci%C3%B3n-python)
+  * [Instalación Sublime Text](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#instalaci%C3%B3n-sublime-text)
   * [Instalación Visual Studio Code](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#instalaci%C3%B3n-visual-studio-code)
   * [Crear cuenta de AWS](https://github.com/luisca1985/chicharrones/wiki/Prerrequisitos#crear-cuenta-de-aws)
 * [Desarrollo Ejemplo](https://github.com/luisca1985/chicharrones/wiki/Desarrollo-Ejemplo)
