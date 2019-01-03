@@ -12,5 +12,7 @@
 [Ver video](http://youtu.be/mFd96885Ibw)
 # Instalación Sublime Text
 [Ver video](http://youtu.be/JudjXZYESOM)
+# Instalación Visual Studio Code
+[Ver video](http://youtu.be/xDfZ4fIg3rQ)
 # Crear cuenta de AWS
 [Ver video](http://youtu.be/iUyZxiTv8hM)
