@@ -19,4 +19,6 @@
 # Comunicación con la base de datos
 [Ver video (parte 1)](http://youtu.be/MR75UbSz2RA)
 
-[Ver video (parte 2)]()
+[Ver video (parte 2)](http://youtu.be/1I82XuuRHHo)
+
+[Ver video (parte 3)]()
