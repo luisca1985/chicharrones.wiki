@@ -12,3 +12,5 @@
 [Ver video](http://youtu.be/6Wa9IelaMQY)
 # Utilizar express (urlencoded y json) y method-override
 [Ver video](http://youtu.be/E0otZGplAOM)
+# Instalar y utilizar mongoose
+[Ver video](http://youtu.be/YU_Eizil6bk)
