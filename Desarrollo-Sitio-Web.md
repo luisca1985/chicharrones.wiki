@@ -8,3 +8,5 @@
 [Ver video](https://youtu.be/xV5gcbotrXY)
 # Instalación nodemon
 [Ver video](http://youtu.be/kPe_XBlmDNM)
+# Instalación de morgan y compression
+[Ver video](http://youtu.be/6Wa9IelaMQY)
