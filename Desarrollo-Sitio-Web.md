@@ -15,4 +15,4 @@
 # Instalar y utilizar mongoose
 [Ver video](http://youtu.be/YU_Eizil6bk)
 # Configuración de rutas
-[Ver video]()
+[Ver video](http://youtu.be/v0boM4YUS2o)
