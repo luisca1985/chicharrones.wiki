@@ -6,3 +6,5 @@
 [Ver video](https://youtu.be/solR2P2No5c)
 # Configuración del puerto
 [Ver video](https://youtu.be/xV5gcbotrXY)
+# Instalación nodemon
+[Ver video](http://youtu.be/kPe_XBlmDNM)
