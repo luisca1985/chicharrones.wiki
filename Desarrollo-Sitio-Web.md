@@ -10,3 +10,5 @@
 [Ver video](http://youtu.be/kPe_XBlmDNM)
 # Instalación de morgan y compression
 [Ver video](http://youtu.be/6Wa9IelaMQY)
+# Utilizar express (urlencoded y json) y method-override
+[Ver video](http://youtu.be/E0otZGplAOM)
