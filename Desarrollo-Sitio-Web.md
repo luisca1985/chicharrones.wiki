@@ -16,3 +16,4 @@
 [Ver video](http://youtu.be/YU_Eizil6bk)
 # Configuración de rutas
 [Ver video](http://youtu.be/v0boM4YUS2o)
+[Ver video (ajustes)](http://youtu.be/glCZEfwCODs)
