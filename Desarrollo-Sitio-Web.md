@@ -20,3 +20,5 @@
 [Ver video (ajustes)](http://youtu.be/glCZEfwCODs)
 # Configuración de controladores
 [Ver video](http://youtu.be/ooB42W5gbYg)
+
+[Ver video](http://youtu.be/Qsjk0lqPack)
