@@ -22,3 +22,5 @@
 [Ver video](http://youtu.be/ooB42W5gbYg)
 
 [Ver video](http://youtu.be/Qsjk0lqPack)
+# Configuración de session, flash y passport
+[Ver video](https://youtu.be/z6ZFhc6VDSk)
